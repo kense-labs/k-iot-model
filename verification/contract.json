@@ -1,0 +1,8 @@
+{
+  "scope": "物联网设备型号目录查询器，按 (vendor_id, model_id) 精确解析设备固件轨道与最大遥测频率，拒绝未知厂商或型号。",
+  "domain": "已知/未知厂商与型号组合共 16 组设备型号解析验证。",
+  "mutant": [
+    "        if cat.vendors[i] == vendor_id && cat.models[i] == model_id {",
+    "        if cat.vendors[i] == vendor_id {"
+  ]
+}
