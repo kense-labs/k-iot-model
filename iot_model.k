@@ -1,7 +1,7 @@
 namespace iot_model;
 
 import std;
-import .internal.core;
+import .internal.iot_model_core;
 
 struct ModelCatalog {
     count:   i64     = 0,
@@ -23,7 +23,7 @@ fn model_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn add_model(cat: ModelCatalog&, vendor_id: i64, model_id: i64, max_hz: i64) -> bool {
-    if vendor_id <= 0 || model_id <= 0 || !core::valid_rate(max_hz) || cat.count >= 16 { return false; }
+    if vendor_id <= 0 || model_id <= 0 || !iot_model_core::valid_rate(max_hz) || cat.count >= 16 { return false; }
     let i = cat.count;
     cat.vendors[i] = vendor_id; cat.models[i] = model_id; cat.max_hz[i] = max_hz;
     cat.count = i + 1;
