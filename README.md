@@ -1,6 +1,6 @@
 # k-iot-model
 
-K1877 · 设备型号目录 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1877 · 设备型号目录 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 物联网设备型号目录查询器，按 (vendor_id, model_id) 精确解析设备固件轨道与最大遥测频率，拒绝未知厂商或型号。
 
@@ -11,7 +11,7 @@ K1877 · 设备型号目录 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import iot_model;`：
 
 ```sh
-k add kense-labs/k-iot-model --version "^0.1.0"
+k add kense-labs/k-iot-model --version "^0.1.1"
 k lock
 k audit
 ```
