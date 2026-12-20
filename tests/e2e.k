@@ -11,5 +11,10 @@ fn main() {
     let miss = iot_model::resolve_model(cat, 1, 99);
     assert(!miss.ok && miss.rc == 2);
     assert(iot_model::model_diagnostic(miss.rc) == "device_model_not_found");
+
+    let b1 = iot_model::resolve_model(cat, 0, 10);
+    assert(!b1.ok && b1.rc == 1);
+    assert(iot_model::model_diagnostic(0) == "ok");
+    assert(iot_model::model_diagnostic(1) == "invalid_vendor_or_model_id");
     print("E2E OK");
 }
